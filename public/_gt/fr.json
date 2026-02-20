@@ -1,0 +1,185 @@
+{
+  "0a4253d4d68cc28c": {
+    "c": [
+      "Livré : ",
+      {
+        "i": 2,
+        "k": "_gt_date_2",
+        "v": "d"
+      }
+    ],
+    "i": 1,
+    "t": "span"
+  },
+  "10b7dbfb91f634eb": "Préparation",
+  "1e3fcb14fe0e5013": {
+    "c": {
+      "d": {
+        "b": {
+          "many": {
+            "c": [
+              {
+                "i": 4,
+                "k": "_gt_n_4",
+                "v": "n"
+              },
+              " éléments"
+            ],
+            "i": 3,
+            "t": "C3"
+          },
+          "other": {
+            "c": [
+              {
+                "i": 4,
+                "k": "_gt_n_4",
+                "v": "n"
+              },
+              " éléments"
+            ],
+            "i": 3,
+            "t": "C3"
+          },
+          "plural": {
+            "c": [
+              {
+                "i": 4,
+                "k": "_gt_n_4",
+                "v": "n"
+              },
+              " éléments"
+            ],
+            "i": 3,
+            "t": "C3"
+          },
+          "singular": {
+            "c": [
+              {
+                "i": 4,
+                "k": "_gt_n_4",
+                "v": "n"
+              },
+              " élément"
+            ],
+            "i": 3,
+            "t": "C3"
+          }
+        },
+        "t": "p"
+      },
+      "i": 2,
+      "t": "Plural"
+    },
+    "i": 1,
+    "t": "div"
+  },
+  "1ec8203b29f1c3e3": {
+    "c": [
+      "Livraison prévue : ",
+      {
+        "i": 2,
+        "k": "_gt_date_2",
+        "v": "d"
+      }
+    ],
+    "i": 1,
+    "t": "span"
+  },
+  "319233c497644a91": "Commandes en cours",
+  "63dcfdf9e3d1858d": "Il s'agit d'un exemple d'application développée avec General Translation pour illustrer l'internationalisation. Elle ne traite pas de vraies commandes.",
+  "7717efb5d0bdfa3a": {
+    "c": [
+      "Commandé le : ",
+      {
+        "i": 2,
+        "k": "_gt_date_2",
+        "v": "d"
+      }
+    ],
+    "i": 1,
+    "t": "span"
+  },
+  "78584573e697532b": "Livré",
+  "8047652dac0d38af": "Suivez vos livraisons de repas avec des statuts en temps réel, des heures de livraison estimées et le détail de chaque commande, le tout entièrement internationalisé.",
+  "87e65bb6d18551f0": "Suivi de livraison de repas",
+  "8cee907d0b0f654a": [
+    {
+      "c": "Total dépensé",
+      "i": 1,
+      "t": "p"
+    },
+    {
+      "c": {
+        "i": 3,
+        "k": "_gt_cost_3",
+        "v": "c"
+      },
+      "i": 2,
+      "t": "p"
+    }
+  ],
+  "9b0060a7582bddfe": "Confirmé",
+  "a744a32c8bb40315": [
+    {
+      "c": "Total d'éléments",
+      "i": 1,
+      "t": "p"
+    },
+    {
+      "c": {
+        "i": 3,
+        "k": "_gt_n_3",
+        "v": "n"
+      },
+      "i": 2,
+      "t": "p"
+    }
+  ],
+  "bc21fac5f0d3dfd7": "Suivi de livraison de repas | Traduction générique",
+  "c7b7d4675a056ff3": "En route",
+  "da43d5fbd8e4db74": "Commandes passées",
+  "f0418c84faab66a5": [
+    {
+      "c": "Commandes actives",
+      "i": 1,
+      "t": "p"
+    },
+    {
+      "c": {
+        "i": 3,
+        "k": "_gt_n_3",
+        "v": "n"
+      },
+      "i": 2,
+      "t": "p"
+    }
+  ],
+  "f719707ac6ab1e39": [
+    {
+      "c": [
+        {
+          "i": 2,
+          "k": "_gt_n_2",
+          "v": "n"
+        },
+        " x ",
+        {
+          "i": 3,
+          "k": "_gt_value_3",
+          "v": "v"
+        }
+      ],
+      "i": 1,
+      "t": "span"
+    },
+    {
+      "c": {
+        "i": 5,
+        "k": "_gt_cost_5",
+        "v": "c"
+      },
+      "i": 4,
+      "t": "span"
+    }
+  ]
+}
